@@ -20,6 +20,8 @@ dtoverlay=pi3-disable-bt
 
 $ sudo systemctl disable hciuart
 
+그리고 reboot......
+
 
 라즈베리파이 UART설명
 
