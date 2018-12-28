@@ -5,3 +5,6 @@ install 보다는 bin를 직접 다운해서 카피하는 방법
 https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
 
 
+
+
+
